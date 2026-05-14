@@ -1,0 +1,85 @@
+﻿<Window x:Class="Database_Project.Window11"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Window11" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <!-- Title -->
+            <RowDefinition Height="Auto" />
+            <!-- Role header -->
+            <RowDefinition Height="*" />
+            <!-- Buttons -->
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Background image -->
+        <Image Source="Pictures\istockphoto-1966767937-612x612.jpg"
+           Stretch="UniformToFill"
+           Panel.ZIndex="-1"
+           Grid.RowSpan="3" Grid.ColumnSpan="1"/>
+
+        <!-- Top Center Title -->
+        <Label Content="Gift Point And Stationers"
+           HorizontalAlignment="Center"
+           VerticalAlignment="Top"
+           Margin="0,15,0,15"
+           FontFamily="Segoe UI Black"
+           FontSize="16"
+           Foreground="White"
+           Background="{x:Null}"
+           Grid.Row="0" />
+
+        <!-- Role Selection Header -->
+        <Label Content="Select Your Role"
+           HorizontalAlignment="Center"
+           Background="{x:Null}"
+           Foreground="#FFFBFAFA"
+           FontFamily="Segoe UI Black"
+           Height="43"
+           FontSize="22"
+           Grid.Row="1" />
+
+        <!-- Buttons container -->
+        <!-- Buttons container -->
+        <StackPanel Grid.Row="2"
+            Orientation="Vertical"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Top"
+            Margin="0,20,0,0"
+            Width="220">
+
+            <Button Content="OWNER"
+            Height="65"
+            Click="Owner_Click"
+            FontFamily="Segoe UI Black"
+            Background="#FF520B5A"
+            Foreground="White"
+            Margin="0,0,0,10" />
+
+            <Button Content="ADMIN"
+            Height="65"
+            Click="Admin_Click"
+            FontFamily="Segoe UI Black"
+            Background="#FF520B5A"
+            Foreground="White"
+            Margin="0,0,0,10" />
+
+            <Button Content="EMPLOYEE"
+            Height="65"
+            Click="Employee_Click"
+            FontFamily="Segoe UI Black"
+            Background="#FF520B5A"
+            Foreground="White" />
+        </StackPanel>
+
+
+    </Grid>
+
+
+</Window>
+
+

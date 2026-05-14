@@ -1,0 +1,50 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Database_Project</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Pictures\10302971.png" />
+    <None Remove="Pictures\1605350.png" />
+    <None Remove="Pictures\4306907.png" />
+    <None Remove="Pictures\5f44f3160a09b51b4fa4634ecdff62dd-money-icon.png" />
+    <None Remove="Pictures\8212701.png" />
+    <None Remove="Pictures\9385289.png" />
+    <None Remove="Pictures\close-428.png" />
+    <None Remove="Pictures\gift.png" />
+    <None Remove="Pictures\istockphoto-1966767937-612x612.jpg" />
+    <None Remove="Pictures\pngimg.com - box_PNG17.png" />
+    <None Remove="Pictures\pngtree-set-of-stationery-items-office-png-image_10465196.png" />
+    <None Remove="Pictures\search-icon-lob.png" />
+    <None Remove="Pictures\silver-close-button-png-15.png" />
+    <None Remove="Pictures\User-Profile-PNG-Image.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="9.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Pictures\10302971.png" />
+    <Resource Include="Pictures\1605350.png" />
+    <Resource Include="Pictures\4306907.png" />
+    <Resource Include="Pictures\5f44f3160a09b51b4fa4634ecdff62dd-money-icon.png" />
+    <Resource Include="Pictures\8212701.png" />
+    <Resource Include="Pictures\9385289.png" />
+    <Resource Include="Pictures\close-428.png" />
+    <Resource Include="Pictures\gift.png" />
+    <Resource Include="Pictures\istockphoto-1966767937-612x612.jpg" />
+    <Resource Include="Pictures\pngimg.com - box_PNG17.png" />
+    <Resource Include="Pictures\pngtree-set-of-stationery-items-office-png-image_10465196.png" />
+    <Resource Include="Pictures\search-icon-lob.png" />
+    <Resource Include="Pictures\silver-close-button-png-15.png" />
+    <Resource Include="Pictures\User-Profile-PNG-Image.png" />
+  </ItemGroup>
+
+</Project>
